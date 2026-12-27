@@ -17,6 +17,7 @@ Receptor durable de eventos de **Chatwoot Cloud**.
 ### Endpoints
 
 - `GET /chatwoot-webhook/health`
+- `GET /chatwoot-webhook/health/delivery` — totales de entrega a AntonIA en 6 horas; responde 503 si todo falló.
 - `POST /chatwoot-webhook/events`
 - `/chatwoot-webhook/transcriptions/*`
 - `/chatwoot-webhook/missed-calls/*`
