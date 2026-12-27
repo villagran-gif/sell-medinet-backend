@@ -9,7 +9,7 @@
   "scripts": {
     "start": "node --import ./attendance-direct/template-bootstrap.js server.js",
     "dev": "node --watch server.js",
-    "test": "node --test chatwoot-dispatcher/*.test.js confirmations/*.test.js attendance/*.test.js attendance-direct/*.test.js"
+    "test": "node --test chatwoot-webhook/*.test.js chatwoot-dispatcher/*.test.js confirmations/*.test.js attendance/*.test.js attendance-direct/*.test.js"
   },
   "dependencies": {
     "express": "^4.19.2",
